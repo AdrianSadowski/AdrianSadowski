@@ -4,7 +4,7 @@
 
 Buduję frontend z myślą o użytkowniku i biznesie. Od ponad 5 lat komercyjnie, głównie w dużych systemach CRM i billingowych dla telekomunikacji. Zanim napiszę kod, pytam, po co jest i kto będzie z niego korzystał.
 
-[![Strona](https://img.shields.io/badge/strona-sadodev.pages.dev-b5532a?style=flat-square&labelColor=1d2433)](https://sadodev.pages.dev)
+[![Strona](https://img.shields.io/badge/strona-adriansadowski.pl-b5532a?style=flat-square&labelColor=1d2433)](https://adriansadowski.pl)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-adrian--sadowski-b5532a?style=flat-square&labelColor=1d2433)](https://www.linkedin.com/in/adrian-sadowski)
 [![E-mail](https://img.shields.io/badge/e--mail-sadow.adrian%40gmail.com-b5532a?style=flat-square&labelColor=1d2433)](mailto:sadow.adrian@gmail.com)
 
@@ -21,7 +21,7 @@ Angular · TypeScript · RxJS · Signals · NgRx · PrimeNG · Tailwind CSS · P
 
 ## Dla klientów
 
-Przyjmuję zlecenia: modernizacja aplikacji Angular, testy E2E w Playwright, wsparcie frontendu, strony z lokalnym SEO i proste aplikacje PWA. Realizacje i szczegóły oferty: **[sadodev.pages.dev](https://sadodev.pages.dev)**. Najprościej napisać na [sadow.adrian@gmail.com](mailto:sadow.adrian@gmail.com).
+Przyjmuję zlecenia: modernizacja aplikacji Angular, testy E2E w Playwright, wsparcie frontendu, strony z lokalnym SEO i proste aplikacje PWA. Realizacje i szczegóły oferty: **[adriansadowski.pl](https://adriansadowski.pl)**. Najprościej napisać na [sadow.adrian@gmail.com](mailto:sadow.adrian@gmail.com).
 
 ## Teraz
 
@@ -30,7 +30,7 @@ Przyjmuję zlecenia: modernizacja aplikacji Angular, testy E2E w Playwright, wsp
 
 ## Wybrane projekty
 
-Kod z pracy komercyjnej jest własnością pracodawców i nie jest publiczny. Opisy realizacji (z liczbami i decyzjami) są na stronie: [sadodev.pages.dev](https://sadodev.pages.dev).
+Kod z pracy komercyjnej jest własnością pracodawców i nie jest publiczny. Opisy realizacji (z liczbami i decyzjami) są na stronie: [adriansadowski.pl](https://adriansadowski.pl).
 
 ---
 
@@ -45,4 +45,4 @@ I build frontend with users and the business in mind. 5+ years of commercial exp
 - **Large business systems.** Quoting and contracts, invoicing, KSeF (Polish e-invoicing), customer service (Comfortel, BSS/CRM platform; Vocatel, emergency notification).
 - **AI in coding work.** Claude Code and Cursor, with agent-oriented documentation, a plan, tests and review on my side.
 
-**Open to freelance work:** Angular modernisation, Playwright E2E testing, frontend support, local-SEO websites and simple PWA apps. Details: [sadodev.pages.dev](https://sadodev.pages.dev) · [sadow.adrian@gmail.com](mailto:sadow.adrian@gmail.com)
+**Open to freelance work:** Angular modernisation, Playwright E2E testing, frontend support, local-SEO websites and simple PWA apps. Details: [adriansadowski.pl](https://adriansadowski.pl) · [sadow.adrian@gmail.com](mailto:sadow.adrian@gmail.com)
